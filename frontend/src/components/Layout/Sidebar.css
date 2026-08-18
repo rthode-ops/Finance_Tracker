@@ -1,0 +1,49 @@
+.sidebar {
+  width: 240px;
+  background-color: var(--card-bg);
+  box-shadow: var(--shadow-md);
+  height: calc(100vh - 64px);
+  position: sticky;
+  top: 64px;
+  padding: 1.5rem 0;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0 1rem;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9375rem;
+  border-radius: var(--radius-md);
+  transition: all 0.2s;
+}
+
+.sidebar-link:hover {
+  color: var(--primary);
+  background-color: var(--bg-primary);
+}
+
+.sidebar-link.active {
+  color: var(--primary);
+  background-color: rgba(79, 70, 229, 0.1);
+}
+
+.sidebar-icon {
+  font-size: 1.25rem;
+}
+
+@media (max-width: 1024px) {
+  .sidebar {
+    display: none;
+  }
+}
