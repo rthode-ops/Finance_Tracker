@@ -36,7 +36,7 @@ const Navbar = () => {
         <div className={`navbar-menu ${isMobileMenuOpen ? 'active' : ''}`}>
           <div className="navbar-links">
             <NavLink
-              to="/"
+              to="/dashboard"
               className={({ isActive }) => `navbar-link ${isActive ? 'active' : ''}`}
               onClick={closeMobileMenu}
             >
